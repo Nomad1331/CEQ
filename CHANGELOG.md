@@ -16,6 +16,20 @@ All notable changes to the Cognitive Enhancement website will be documented in t
 
 ---
 
+## [2.7.8] - 2026-01-21
+
+### Changed
+- **Favicon and Social Preview Images** - Updated to use local files from public folder (@public/favicon.png and @public/socialmediapreview.png)
+- **Improved Performance** - Using local assets instead of external URLs for better loading speed
+- **Enhanced SEO** - Proper local OpenGraph and Twitter card images for better social sharing
+
+### Technical
+- Updated index.html to reference local favicon and social preview images
+- Changed external URLs to local paths for better performance
+- Fixed MIME type for favicon to image/png
+
+---
+
 ## [2.7.7] - 2026-01-21
 
 ### Changed
